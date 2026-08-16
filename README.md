@@ -2,6 +2,8 @@
 
 A data analysis and dashboard project exploring customer churn for a telecom provider — identifying who is leaving, why, and how much revenue is at risk.
 
+---
+
 ## 📊 Project Overview
 
 This project analyzes customer-level data from a telecom company to understand churn behavior and its business impact. The analysis covers customer demographics, account/contract details, subscribed services, billing information, and churn status, and is summarized in an interactive dashboard with three views: **Executive Overview**, **Churn Deep Dive**, and **Customer Value**.
@@ -17,10 +19,13 @@ This project analyzes customer-level data from a telecom company to understand c
 | ARPU (Average Revenue Per User) | $64.76 |
 | CLTV (Customer Lifetime Value) | $16.06M |
 
+---
+
 ## 🗂️ Dataset
 
 **File:** `WA_Fn-UseC_-Telco-Customer-Churn.csv`
-**Rows:** 7,043 customers | **Columns:** 21
+**Rows:** 7,043 customers
+**Columns:** 21
 
 | Column | Description |
 |---|---|
@@ -42,14 +47,17 @@ This project analyzes customer-level data from a telecom company to understand c
 **Derived field used in the dashboard:**
 - `tenur_categ` — tenure bucketed into `0-12 Months`, `13-24 Months`, `25-48 Months`, `+49 Months`
 
-## 📈 Dashboard
+---
 
+## 📈 Dashboard
 
 An interactive report (Power BI style) with slicers for `Contract` and `tenur_categ`, spread across three pages:
 
 1. **Executive Overview** — total customers, revenue, churn rate, ARPU, and breakdowns of customers by churn status, contract type, and tenure bucket, plus monthly charges by churn.
 2. **Churn Deep Dive** — churn rate segmented by internet service type, contract type, and payment method.
 3. **Customer Value** — active customers, MRR, CLTV, lifetime revenue at risk, profit estimate, and CLTV broken down by churn status and contract type.
+
+---
 
 ## 🔑 Key Findings
 
@@ -60,6 +68,8 @@ An interactive report (Power BI style) with slicers for `Contract` and `tenur_ca
 - **New customers are at highest risk**: churn is concentrated in the 0–12 month tenure bucket, while long-tenured customers (49+ months) are the most loyal segment.
 - **Revenue exposure**: churned customers represent $139.1K of monthly revenue (30.5% of total), and long-term contracts hold the highest CLTV, reinforcing the value of contract upgrades.
 
+---
+
 ## 💡 Suggested Actions
 
 - Incentivize month-to-month customers to migrate to annual contracts (discounts, loyalty perks).
@@ -67,10 +77,23 @@ An interactive report (Power BI style) with slicers for `Contract` and `tenur_ca
 - Encourage a shift away from electronic check toward automatic payment methods.
 - Focus retention efforts on customers in their first 12 months (onboarding experience, early check-ins, welcome offers).
 
+---
+
 ## 🛠️ Tools & Method
 
 - **Data source:** IBM Sample Telco Customer Churn dataset
 - **Analysis/dashboard:** Built as a BI report (Power BI-style visuals: KPI cards, donut/pie charts, bar charts, and a matrix table) with interactive slicers for contract type and tenure category
+
+---
+
+## 📁 Repository Structure
+
+```
+├── WA_Fn-UseC_-Telco-Customer-Churn.csv   # Customer-level churn dataset (7,043 rows)
+└── README.md                              # This file
+```
+
+---
 
 ## 📌 Definitions
 
